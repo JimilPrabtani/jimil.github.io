@@ -39,7 +39,7 @@ onMounted(() => {
                             <div
                                 class="relative w-full text-black overflow-hidden flex flex-col items-start gap-6 h-fit">
                                 <div class="gap-4 flex items-center flex-col lg:flex-row">
-                                    <img v-if="project.desktop_pic" :src="project.desktop_pic" :alt="`${project.title} — screenshot`" loading="lazy" decoding="async" class="w-full lg:w-auto lg:h-52 object-contain"/>
+                                    <img v-if="project.desktop_pic" :src="project.desktop_pic" :alt="`${project.title} — screenshot`" loading="lazy" decoding="async" class="w-full lg:w-auto lg:h-[15.6rem] object-contain"/>
                                     <div class="z-20 min-h-full w-full text-white p-4 text-left flex flex-col gap-4">
                                         <p>{{ project.description }}</p>
                                         <ul v-if="project.tags" class="flex flex-wrap gap-2 list-none" aria-label="Technologies used">
